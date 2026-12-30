@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kế hoạch năm 2027 theo từng tháng và từng ngày" />
+  <title>Kế hoạch 2027</title>
+  <link rel="stylesheet" href="planner.css" />
+  <script defer src="planner.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#" id="home">Kế hoạch 2027</a>
+      <nav class="actions" aria-label="Công cụ">
+        <button class="btn ghost" id="exportBtn" type="button">Xuất dữ liệu</button>
+        <label class="btn ghost" for="importFile">Nhập dữ liệu</label>
+        <input id="importFile" type="file" accept="application/json" hidden />
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- Tổng quan năm -->
+    <section id="yearView" aria-labelledby="yearTitle">
+      <h1 id="yearTitle">Năm 2027</h1>
+      <p class="muted">Chọn một tháng để lập kế hoạch từng ngày. Dữ liệu chỉ lưu trong trình duyệt của bạn.</p>
+      <div class="overall" aria-live="polite">
+        <div class="bar"><span id="overallBar"></span></div>
+        <p id="overallText" class="muted"></p>
+      </div>
+      <div class="months" id="months"></div>
+      <p class="note">Chủ đề từng tháng là gợi ý lập kế hoạch dựa trên xu hướng chung của năm (học hành, công việc ổn định, thận trọng với tiền, giao tiếp rõ ràng, nhà cửa). Đây không phải dự báo chính xác từng tháng và chỉ để tham khảo.</p>
+    </section>
+
+    <!-- Một tháng -->
+    <section id="monthView" hidden aria-labelledby="monthTitle">
+      <div class="month-head">
+        <button class="btn ghost" id="prev" type="button" aria-label="Tháng trước">‹</button>
+        <h2 id="monthTitle"></h2>
+        <button class="btn ghost" id="next" type="button" aria-label="Tháng sau">›</button>
+        <button class="btn ghost" id="back" type="button">Về năm</button>
+      </div>
+      <p class="theme" id="monthTheme"></p>
+
+      <div class="grid2">
+        <div>
+          <div class="cal-head" aria-hidden="true">
+            <span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span><span>T7</span><span>CN</span>
+          </div>
+          <div class="cal" id="cal" role="grid" aria-label="Lịch tháng"></div>
+        </div>
+
+        <aside class="panel">
+          <h3>Mục tiêu tháng</h3>
+          <form class="add" id="goalForm">
+            <input id="goalInput" type="text" placeholder="Thêm mục tiêu cho tháng" maxlength="120" required />
+            <button class="btn" type="submit">Thêm</button>
+          </form>
+          <ul class="list" id="goalList"></ul>
+
+          <h3 id="dayTitle">Chọn một ngày</h3>
+          <form class="add" id="taskForm">
+            <input id="taskInput" type="text" placeholder="Việc cần làm trong ngày" maxlength="120" required />
+            <button class="btn" type="submit">Thêm</button>
+          </form>
+          <ul class="list" id="taskList"></ul>
+          <label class="lbl" for="noteInput">Ghi chú ngày</label>
+          <textarea id="noteInput" rows="3" placeholder="Ghi chú ngắn"></textarea>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">Dữ liệu lưu trên máy bạn (localStorage). Hãy dùng "Xuất dữ liệu" để sao lưu.</footer>
+</body>
+</html>
