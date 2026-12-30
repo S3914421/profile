@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harada 64 | Kế hoạch 2027</title>
+  <link rel="stylesheet" href="planner.css" />
+  <link rel="stylesheet" href="harada.css" />
+  <script defer src="harada-data.js"></script>
+  <script defer src="harada.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="index.html">Kế hoạch 2027</a>
+      <nav class="actions" aria-label="Điều hướng">
+        <a class="btn ghost" href="index.html">Lịch</a>
+        <a class="btn" href="harada.html">Harada 64</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <h1>Harada 64</h1>
+    <p class="muted">1 mục tiêu, 8 trụ cột, 64 hành động. Dữ liệu lưu trong trình duyệt của bạn.</p>
+    <label class="lbl" for="goal">Mục tiêu trung tâm (bạn có thể sửa)</label>
+    <textarea id="goal" rows="3"></textarea>
+    <label class="lbl" for="why">Vì sao mục tiêu này quan trọng với tôi</label>
+    <textarea id="why" rows="3" placeholder="Viết bằng lời của bạn"></textarea>
+    <div class="overall"><div class="bar"><span id="bar"></span></div><p id="txt" class="muted"></p></div>
+    <div id="pillars" class="pillars"></div>
+
+    <section class="panel habits">
+      <h3>Thói quen hôm nay <span id="today" class="muted"></span></h3>
+      <ul class="list" id="habits"></ul>
+    </section>
+    <p class="note">Mục tiêu và các trụ là gợi ý ban đầu, hãy sửa cho đúng điều bạn muốn.</p>
+  </main>
+</body>
+</html>

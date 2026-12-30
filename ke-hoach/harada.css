@@ -1,0 +1,7 @@
+.pillars{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;margin-top:14px}
+.pil{background:var(--surface);border:1px solid #1e293f;border-radius:var(--r);padding:14px}
+.pil h3{margin:0 0 8px;display:flex;justify-content:space-between;gap:8px}
+.pil h3 small{color:var(--muted);font-weight:400}
+.pil li{align-items:flex-start;font-size:14px}
+.habits{margin:24px 0 0}
+textarea{resize:vertical}
